@@ -1,0 +1,14 @@
+# Temp files
+tmpclaude-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Claude local settings (optional - remove if you want to share)
+# .claude/
